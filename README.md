@@ -8,7 +8,7 @@
 
 ## 🎵 Sobre mí
 
-- Creo música electrónica (melodic techno, deep house, etc.) y la distribuyo en **Apple Music, Amazon Music, Spotifi**, etc.
+- Creo música electrónica (melodic techno, deep house, etc.) y la distribuyo en **Apple Music, Amazon Music, Spotify**, etc.
 - Subo contenido en YouTube sobre **Ableton Move** + hacks de accesibilidad (screen readers, TTS, Raspberry Pi).
 - Desarrollo herramientas, backends y proyectos con Node.js, Express, Linux y hardware.
 - Creo que la tecnología y la música deben ser accesibles para todos.
@@ -22,7 +22,7 @@
 - **Hardware / DevOps**: Raspberry Pi, Mac M-series, Debian/Linux, servidores self-hosted
 - **Otros**: Git, accesibilidad (TTS, NVDA)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DrAlproductions&layout=compact&theme=dark&hide=autoit)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DrAlproductions&layout=compact&theme=dark)
 
 ---
 
