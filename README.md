@@ -18,19 +18,11 @@
 ## 🛠️ Tecnologías y herramientas
 
 - **Música**: Ableton Move, producción electrónica
-- **Programación** : Autoit3,Html, JavaScript, Node.js, Express, Python, Bash
+- **Programación**: JavaScript, Node.js, Express, Python, Bash, HTML, AutoIt3
 - **Hardware / DevOps**: Raspberry Pi, Mac M-series, Debian/Linux, servidores self-hosted
-- **Otros**: Git, accesibilidad (TTS, NVDA).
+- **Otros**: Git, accesibilidad (TTS, NVDA)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DrAlproductions&layout=compact&theme=dark)
-
----
-
-## 🚀 Proyectos destacados
-
-
-
-- [nvgt-agent-guide](https://github.com/DrAlproductions/nvgt-agent-guide) – Guía para trabajar con NVGT y agentes de IA
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DrAlproductions&layout=compact&theme=dark&hide=autoit)
 
 ---
 
@@ -38,13 +30,13 @@
 
 - 🎥 **YouTube**: [@DrAlprosound115](https://www.youtube.com/@DrAlprosound115)
 - 📷 **Instagram**: [@alf.rdrs](https://www.instagram.com/alf.rdrs)
-- 🐦 **X / Twitter**: [@alf_rdrs](https://x.com/alf_rdrs)
+- 🐦 **X**: [@alf_rdrs](https://x.com/alf_rdrs)
 - 🎧 **Escucha mi música**: Busca **DrAl ProSound** en plataformas
 
 ---
 
-## 📈 Actualmente...
+## 📈 Actualmente trabajando en...
 
-Trabajando en mejorar mi setup de producción musical + accesibilidad, proyectos en Raspberry Pi y subiendo más código relacionado con mis hacks de Ableton Move.
+Mejorar mi setup de producción musical + accesibilidad, proyectos en Raspberry Pi y subir más código de mis hacks de Ableton Move.
 
 ¡Siempre abierto a colaboraciones y aprender más!
